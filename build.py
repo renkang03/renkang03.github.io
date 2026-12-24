@@ -24,7 +24,7 @@ from markdown_lite import to_html
 SITE = {
     "name": "Ren Kang Lee",
     "url": "https://renkang03.github.io",  # change this if the site lives elsewhere
-    "email": "rk8lee@gmail.com",
+    "email": "rlee40@uco.edu",
     "github": "https://github.com/renkang03",
 }
 
