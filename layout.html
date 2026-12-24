@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:image" content="{{url}}/images/share.png">
+<meta property="og:url" content="{{url}}/{{address}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="{{root}}images/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="{{name}}" href="{{root}}feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="{{root}}style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="page mast">
+  {{brand}}
+  <div class="strip">
+    <nav aria-label="Main">
+      <a href="{{root}}about/"{{on_about}}>About</a>
+      <a href="{{root}}projects/"{{on_projects}}>Projects</a>
+      <a href="{{root}}blog/"{{on_blog}}>Blog</a>
+      <a href="{{root}}contact/"{{on_contact}}>Contact</a>
+    </nav>
+    <span>Edmond, Oklahoma. {{issue}}</span>
+  </div>
+</header>
+{{content}}
+<footer class="page">
+  <div class="foot">
+    <p>© {{year}} {{name}}</p>
+    <p>
+      <a href="mailto:{{email}}">{{email}}</a>
+      <a href="{{github}}">GitHub</a>
+      <a href="{{root}}feed.xml">RSS</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>

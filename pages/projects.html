@@ -1,0 +1,55 @@
+---
+title: Projects
+description: Endless Runner, a browser game you can play here, and Workout Tracker, a C# desktop app backed by SQL Server.
+---
+<main id="main" class="page">
+<div class="title">
+  <h1>Projects</h1>
+  <p class="deck">Two things I've built, one of which you can play right here.</p>
+</div>
+
+<!-- To add a project, copy one <section class="project"> ... </section> and change the words. -->
+
+<section class="project" id="endless-runner">
+  <div class="heading">
+    <h2>Endless Runner</h2>
+    <p class="by">October 2026. JavaScript, HTML5 Canvas, Web Audio API, Node.js</p>
+  </div>
+  <iframe class="game" src="{{root}}play/endless-runner/" title="Endless Runner game" loading="lazy" allow="fullscreen; autoplay"></iframe>
+  <p class="hint">Click the game, then use <kbd>Space</kbd> to jump and <kbd>↓</kbd> to duck. On a phone, tap the left side to jump and hold the right side to duck. <a href="{{root}}play/endless-runner/">Open it full size</a></p>
+  <div class="facts">
+    <p><b>64</b> pairs of obstacles, each one proven beatable at top speed</p>
+    <p><b>10</b> automated checks that run without a browser</p>
+    <p><b>0</b> frameworks, image files or sound files</p>
+  </div>
+  <div class="columns">
+    <div>
+      <h3>What it is</h3>
+      <p>You run, jump stone blocks and duck under birds and dragons while the world speeds up and day turns to night. The characters are drawn from grids of letters in the code, and the sounds are generated as you play.</p>
+    </div>
+    <div>
+      <h3>How it's built</h3>
+      <p>The rules never touch the screen, so they run on their own in Node. That let me write tests that search for a way past every pair of obstacles. Hitboxes follow the artwork, so near misses feel fair.</p>
+    </div>
+  </div>
+  <p class="actions"><a class="button" href="{{root}}blog/proving-my-game-can-be-beaten/">Read how the tests work</a> <a href="{{github}}/endless_runner">Code on GitHub</a></p>
+</section>
+
+<section class="project" id="workout-tracker">
+  <div class="heading">
+    <h2>Workout Tracker</h2>
+    <p class="by">December 2025. C#, Windows Forms, SQL Server</p>
+  </div>
+  <div class="columns">
+    <div>
+      <h3>What it is</h3>
+      <p>A Windows desktop app for logging workouts. You can add, edit, delete and sort them, and everything is stored in a SQL Server database.</p>
+    </div>
+    <div>
+      <h3>How it's built</h3>
+      <p>Every query is parameterized to block SQL injection. Every input is validated too, including a check that the reps you enter match the number of sets.</p>
+    </div>
+  </div>
+  <p class="actions"><a href="{{github}}/workout-tracker">Code on GitHub</a></p>
+</section>
+</main>

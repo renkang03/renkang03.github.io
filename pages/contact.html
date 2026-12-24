@@ -1,0 +1,25 @@
+---
+title: Contact
+description: Write to Ren Kang Lee about a role, a project or anything on this site.
+---
+<main id="main" class="page">
+<div class="contact">
+  <div>
+    <h1>Write to me</h1>
+    <p class="deck">About a role, a project or something you read here.</p>
+    <p>The button opens your own email app with the message already written. Nothing is sent until you send it there.</p>
+    <p>You can also email me directly at <a href="mailto:{{email}}">{{email}}</a> or find me on <a href="{{github}}">GitHub</a>.</p>
+  </div>
+  <form id="contact" action="mailto:{{email}}" method="post" enctype="text/plain" data-email="{{email}}">
+    <label for="name">Your name</label>
+    <input id="name" name="name" autocomplete="name" maxlength="80" required>
+    <label for="subject">Subject</label>
+    <input id="subject" name="subject" maxlength="120" required>
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="7" maxlength="1500" required></textarea>
+    <button class="button">Open in my email app</button>
+    <div id="after" role="status"></div>
+  </form>
+</div>
+</main>
+<script src="{{root}}contact.js"></script>
