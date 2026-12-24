@@ -51,7 +51,7 @@ To give a post a main picture, add these lines under the title. The last two are
 | Projects | `pages/projects.html` (copy a whole section to add one) |
 | Your email or the site address | the `SITE` lines at the top of `build.py` |
 | Resume | replace `static/ren-kang-lee-resume.pdf` (this copy leaves out your phone number) |
-| Photo | replace `static/images/ren-kang-lee.png` |
+| Photo | replace `static/images/ren-kang-lee.webp`. For a PNG or JPG, also change the file name in `pages/index.html` and `pages/about.html` |
 | Colors and fonts | the top of `static/style.css` |
 
 The game in `static/play/endless-runner` is a copy. If you update the game on GitHub, copy the new files here too.
